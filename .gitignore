@@ -1,0 +1,8 @@
+# evhy-b71c19
+.DS_Store
+*.pyc
+target/
+__pycache__/
+Thumbs.db
+*.egg-info/
+# ymbz-4093
