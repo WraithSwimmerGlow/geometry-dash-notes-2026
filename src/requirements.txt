@@ -1,0 +1,4 @@
+# runtime pins for geometry-dash-notes-2026 (evhy-b71c19)
+click>=8,<9
+rich
+# 48sj-c96e
